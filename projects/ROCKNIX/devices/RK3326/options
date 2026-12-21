@@ -80,7 +80,7 @@
     ZRAM_COMPRESSION_ALGO="lz4"
 
   # ZRAM Size
-    ZRAM_SWAP_SIZE="0"
+    ZRAM_SWAP_SIZE="512"
 
   # Disk Swap
     SWAP_FILE_SIZE="0"
